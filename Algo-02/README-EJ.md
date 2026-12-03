@@ -34,4 +34,11 @@ changed, or rejected. Identify supplied files as supplied.]
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Your scan lookup displays the requested book details for found IDs.
+- Your README identifies the four supplied growth patterns.
+
+### Suggested Improvements
+- Your `build_index` currently returns a list, not the required dictionary mapping each ID to its book. Update it and make both lookup functions return the matching book or `None`; then complete tests for B1, B4, a missing ID, empty input, unchanged records, repeated requests, and duplicate-ID rejection.
+- Review `v2/Demos/Week_02/Demo_01_Lookup_Growth` and `v2/Demos/Week_02/Demo_03_Workload_Tradeoffs`. Before running your own code, predict the B1, B4, and missing-ID results. Explain why B1 is a best-case scan but a scan can still take O(n), and compare one scan with building an O(n)-time, O(n)-space index that can be reused for average-case O(1) lookups. Use the demos to check your reasoning, not to copy their implementation.
+- Because this was paired work, the core lookup logic should be consistent between partners; individual README explanations and reflections may differ. Your submitted `main.py` returns a list from `build_index`, while the paired version builds the required ID-to-book dictionary. With a list, `indexed_lookup` cannot find a book by its ID. This difference is a version/coordination issue to discuss, not proof of what happened. Explain the divergence in your work notes, then demonstrate that you can independently build and use the required dictionary rather than copying a fix without understanding it.

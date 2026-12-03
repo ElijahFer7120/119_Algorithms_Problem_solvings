@@ -29,4 +29,12 @@ Keep notes brief in your own words; the app/tests contain the detailed evidence.
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Your BFS/DFS and route functions use the expected queue, stack, and parent-tracking approach; your tests and app run successfully.
+- Your case B test correctly verifies that blocking Office and Packing leaves no route to Loading.
+- Your core route logic matches Parker's shared implementation; your individual restriction case is appropriately different.
+
+### Suggested Improvements
+- Correct the model explanation: the route minimizes **hops**, not travel time; explain that Annex is valid as a disconnected node with no neighbors.
+- Add the missing traversal checks for an invalid start name and traversal from a disconnected start. Briefly explain why BFS returns a fewest-hop route and state the core traversal complexity.
+- Expand your contribution and AI notes with what you personally handled and what you checked or changed after assistance.

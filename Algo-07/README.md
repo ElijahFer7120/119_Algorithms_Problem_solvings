@@ -29,4 +29,12 @@ Shared code/results are allowed; these observations are in your own words.
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Your greedy tests distinguish a suboptimal exact payment from a greedy failure and a truly impossible amount.
+- Your memoization run checks the n=5 result and correctly counts hits within total calls.
+- Your AL07 logic matches Garrett's paired implementation, and your README records your contribution and a pair decision.
+
+### Suggested Improvements
+- Add the required invalid-input checks and explicitly test a cache hit for a previously saved zero.
+- State the n=5 comparison clearly (15 calls versus 9, including 3 hits) and explain reuse versus additional cache storage; clarify that these are call counts, not timings.
+- Expand your AI note to identify what you checked or changed after receiving assistance.

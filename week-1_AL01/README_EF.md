@@ -27,4 +27,10 @@ Dylan helped with how to configure the code to run right and he actually added i
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Your validation identifies unusable records, and the console output presents open tickets and records needing checking clearly.
+- Dylan's account credits you with keying in a substantial amount of `Task_1.py` and adding the Tuesday output and visual changes.
+
+### Suggested Improvements
+- Implement and test the final follow-up policy, including the boundary and changed/preserved results after refactoring.
+- Your README describes your contribution only as “writing down the code,” without specifying the substantial implementation work Dylan reports. In future paired assignments, document what you implemented, your decisions, and what you tested. This helps me, as your instructor, assess your individual effort in a paired assignment.

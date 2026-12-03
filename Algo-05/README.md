@@ -29,4 +29,12 @@ Short bullets are enough; traces/counts can stay in the console.
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Your insertion sort produces the expected age order, preserves the tie order, and displays the expected six comparisons and five right-shifts.
+- Your pipeline creates separate age-ordered and ID-ordered views and rebuilds the selection for the changed threshold.
+
+### Suggested Improvements
+- Put the AL04 search functions and their imports in the required local `search_algorithms.py`, then import and use them from the pipeline.
+- Make `test_assignment.py` call `assignment_checks()` before reporting success. Add checks for the search functions and run the test file itself; as written, its normal run prints success without executing the assertions.
+- Rewrite the workload notes to distinguish sorting from searching: explain the setup and extra storage for a reusable ID view, why a single request may use a scan, and why views must be rebuilt after the threshold changes. Replace the unsupported claim that the copied search functions make sorting faster.
+- Identify one AI suggestion you reviewed and a specific check you used to verify it.

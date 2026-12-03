@@ -27,4 +27,11 @@ I had AI to help with assisting me with figuring out how to code things and expl
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Your linear and binary searches find T403 and record the values or bounds they inspect.
+- Your T401 example demonstrates why binary search can miss a present value when the input is not ordered by the search key.
+- Your focused tests passed for found and missing targets, boundaries, category matches, traces, and unchanged inputs.
+
+### Suggested Improvements
+- Complete the personal submission layout: move the working files out of `starter/`, name the test file `test_assignment.py`, remove the leftover starter message, and verify both required commands from the AL04 folder.
+- Replace the contribution placeholder and be specific about what AI assistance helped with and how you checked the resulting code.

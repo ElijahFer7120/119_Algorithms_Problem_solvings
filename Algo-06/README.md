@@ -29,4 +29,11 @@ me coding in this project helped me understand how the function would grab the a
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Your recursive and explicit-stack implementations both produce the expected total of 25 usable items for the selected inventory scenario.
+- The displayed report identifies the inclusion rule and units, and the test script passes its current checks.
+
+### Suggested Improvements
+- Extend your tests so both functions are checked on small included/excluded entries, empty and nested groups, unchanged input, and malformed records whose status would otherwise exclude them. Most of the current small-fixture checks exercise only `recursive_total`.
+- Rename `test.py` to the required `test_assignment.py` and verify the README's run commands from the assignment folder.
+- In your existing learning notes, explain how recursive calls combine child totals and how the explicit stack visits pending records. Replace the metaphor with one concrete example of which nested entries contribute and why; identify your individual contribution and what you checked after AI help.
