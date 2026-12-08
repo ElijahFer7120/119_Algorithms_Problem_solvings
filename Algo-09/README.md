@@ -30,4 +30,15 @@ Keep these brief in your own words. Detailed evidence stays in your app and test
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+
+- The Stage 3 application runs and shows the weighted rankings, matching contributions, metadata digest changes, and what the digest does not establish.
+- The Stage 1 test run passes its six assertions, including the independent Jaccard example and input-preservation checks.
+
+### Suggested Improvements
+
+- The Stage 2 test run fails: it passes `WEIGHTS` (queues weighted 4) but expects the equal-weight order `LR013`, `LR002`. With those weights, `LR003` is second. Test equal weights with `{}`, then separately assert the weighted result. The Stage 3 runner currently stops at this Stage 2 failure.
+- When run alone, the Stage 3 test also fails: it compares IDs to the literal `"LIMITATION_ID"` instead of using the constant, so it never removes LR013's tags. It also uses weighted scores while expecting the equal-weight order. Use the actual constant and the intended weights, then assert the ranking change, unchanged source catalog, title-only digest change with unchanged recommendations/scores, and digest invariance under reordered records/tags.
+- Add executable assertions for the Stage 1 and Stage 2 cases that are currently only listed in comments, including empty/no-overlap/missing-tag cases, score contributions, tie behavior, input reversal, and ranking boundaries.
+- Update the README test command to `py -3.14 testassignment.py`; `test_assignment.py` is not present in the submission.
+- The requested Stage 3 test setting is absent: `TEST_STAGE` remains `1`, so the normal test run executes only Stage 1. Set it to `3` for the final submission after fixing the later-stage assertions.
