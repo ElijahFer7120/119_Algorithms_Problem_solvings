@@ -23,9 +23,9 @@ def scan_lookup(records, book_id):
 
 def build_index(records):
     """Map each previously validated catalog ID to its book record."""
-    index = []
+    index = {}
     for record in records:
-        index.append(record)
+        index[record["id"]] = record
     return index
     # Begin with an empty dictionary.
     # Visit each book once; use its ID as the key and its record as the value.
@@ -38,8 +38,6 @@ def indexed_lookup(index, book_id):
     """Return the indexed book or None when the catalog ID is absent."""
     if book_id == "":
         return "No book ID provided"
-    if book_id not in index:
-        return "There is no book with that id"
     return index.get(book_id)
     # Check whether the requested ID is a dictionary key.
     # Return the associated book when present; otherwise return None.
