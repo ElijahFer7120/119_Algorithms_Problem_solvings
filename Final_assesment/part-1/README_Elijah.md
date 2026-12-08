@@ -28,4 +28,15 @@ understand your work; detailed results stay in the app/tests.
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+
+- The task applications and your complete test file run successfully. Your tests check badge identity and repeat order, route closures and boundaries, and independent weighted-ranking results.
+- You corrected Task C to score against the union of profile and resource tags and verified the independent H04 and H05 scores.
+- You identified that unfinished support helpers were blocking Tasks B and C, completed them, and then ran the tasks and tests.
+
+### Suggested Improvements
+
+- In Task A's set-based method, use a second set to track IDs already reported. `repeat_ids` is currently a list, so checking whether an ID was reported can still require a scan and weakens the set method's efficiency.
+- Task B finds a route with the fewest connections; it does not choose the shortest edge or establish quickest travel. Also handle an empty graph in `validate_route_request`: unknown endpoints currently pass validation when the graph has no nodes.
+- Your AI note says it explained "concepts" but does not name which ones. Specify only the concepts AI actually helped explain—for example, Task A's earlier-record comparison versus set membership and their time/space tradeoff; Task B's FIFO BFS, first-parent tracking and fewest-hop objective; or Task C's weighted matched-tag numerator, union denominator and top-k ordering. Say what you checked and which suggestions you changed or rejected.
+- Make the README reasoning more precise: describe Task C's score as matched-tag weight divided by union-tag weight, and explain that a high tag score measures tag overlap, not resource quality or successful resolution.
